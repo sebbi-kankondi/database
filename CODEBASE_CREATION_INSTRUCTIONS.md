@@ -344,3 +344,16 @@ npm run dev
 - [ ] Dashboard excludes forbidden summary columns.
 - [ ] Revenue/expense balancing and not_accounted are correct.
 
+
+---
+
+## 16) Implemented Starter Scripts in This Repository
+The following starter implementation is now generated under `transport_fleet_database/`:
+
+- Backend API and jobs: `transport_fleet_database/backend/app/...`
+- SQL migrations: `transport_fleet_database/sql/001_create_tables.sql`, `transport_fleet_database/sql/002_views_and_indexes.sql`
+- Windows setup scripts: `transport_fleet_database/scripts/setup_windows.ps1`, `transport_fleet_database/scripts/run_backend.ps1`
+- Step-by-step setup guide: `transport_fleet_database/README.md`
+
+Use these files directly in the target directory:
+`C:\Users\Sebbi Kankondi\Documents\property\transport_fleet\database`
