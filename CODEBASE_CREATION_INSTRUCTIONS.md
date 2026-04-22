@@ -279,8 +279,8 @@ Charts:
 
 ## 11) Scheduler Jobs
 Configure in backend startup:
-1. `process_trip_reports_job` every 10 minutes.
-2. `cleanup_used_files_job` every 60 minutes.
+1. `process_trip_reports_job` once every day.
+2. `cleanup_used_files_job` once every day.
 3. Optional: `recompute_dashboard_aggregates_job` nightly.
 
 Ensure idempotency:
