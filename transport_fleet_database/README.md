@@ -15,6 +15,7 @@ Copy this `transport_fleet_database` folder into that directory.
 ## 2. Backend setup (Windows)
 ```powershell
 cd transport_fleet_database\backend
+Set-ExecutionPolicy -Scope Process -ExecutionPolicy Bypass #bypass PowerShell security policy 
 python -m venv .venv
 .\.venv\Scripts\Activate.ps1
 pip install -r requirements.txt
